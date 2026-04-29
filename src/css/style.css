@@ -532,3 +532,92 @@ a {
   border-radius: 4px;
   display: inline-block;
 }
+.footer__container {
+  background: #263238;
+}
+.footer__content {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-inline: 165px;
+  padding-block: 64px;
+  gap: 30px;
+}
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 350px;
+}
+.footer__copy {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #ababab;
+  margin: 0;
+}
+.footer__social {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+.footer__nav {
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+  margin-left: 125px;
+}
+
+.footer__col-title {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  color: #ffffff;
+  margin: 0 0 24px 0;
+}
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+.footer__links a {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #ababab;
+}
+.footer__newsletter {
+  display: flex;
+  flex-direction: column;
+}
+.footer__form {
+  display: flex;
+  align-items: center;
+  background: #3a4449;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 6px 8px;
+}
+.footer__form input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 14px;
+  flex: 1;
+}
+
+.footer__form button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
